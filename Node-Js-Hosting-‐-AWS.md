@@ -28,12 +28,13 @@
   ![image](https://github.com/alimhalinew/devops/assets/38875893/b7aee3a1-f085-46b9-b3bb-18162a5390c6)
 
 7. Step8 - Install Node and NPM
-  --shell
+  
+  ```shell
   curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
   sudo apt-get update
   sudo apt install nodejs
   node --version
-  ---
+  ```
 
 
 
