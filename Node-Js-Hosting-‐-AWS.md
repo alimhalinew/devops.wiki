@@ -16,5 +16,27 @@
   
    ![image](https://github.com/alimhalinew/devops/assets/38875893/9f07ffaf-e138-436c-aded-2bcaa39eb2d3)
 
+4. Step5 - connect instance 
+    
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/c113f253-1056-46dd-b2a7-09b1bc756ca5)
+
+5.  step6 - open terminal - paste 
+    
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/45e316ae-1667-4bb8-91d4-fa9b03f167a8)
+6. Step7 - update package and dependencies 
+   
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/b7aee3a1-f085-46b9-b3bb-18162a5390c6)
+
+7. Step8 - Install Node and NPM
+  --command
+  curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+  sudo apt-get update
+  sudo apt install nodejs
+  node --version
+
+
+
+
+
 
 
