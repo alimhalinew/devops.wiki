@@ -1,33 +1,33 @@
 # Manual Node Js Hosting
 
 ## Below are the following steps..
-1. Step1 -- Login in AWS and go to EC2
+### 1. Step1 -- Login in AWS and go to EC2
 
 ![image](https://github.com/alimhalinew/devops/assets/38875893/96501b61-9bbe-456f-ac16-47dd64a1e409)
 
-2. Step2- Click on launch a stance link and fill the EC2 details..
+### 2. Step2- Click on launch a stance link and fill the EC2 details..
 ![image](https://github.com/alimhalinew/devops/assets/38875893/2bcc3bed-96db-408b-8934-dbc3cf2c38dc)
 
   After launching the new instance
   ![image](https://github.com/alimhalinew/devops/assets/38875893/5eb1e091-ecb3-4196-910a-96bf740baaeb)
 
 
-3. Step3- Click Elastic Ip link -create elastic ip (static Ip) and bind with your instance, because static does not change If the instance started.  
+### 3. Step3- Click Elastic Ip link -create elastic ip (static Ip) and bind with your instance, because static does not change If the instance started.  
   
    ![image](https://github.com/alimhalinew/devops/assets/38875893/9f07ffaf-e138-436c-aded-2bcaa39eb2d3)
 
-4. Step4 - connect instance 
+### 4. Step4 - connect instance 
     
   ![image](https://github.com/alimhalinew/devops/assets/38875893/c113f253-1056-46dd-b2a7-09b1bc756ca5)
 
-5.  step5 - open terminal - paste 
+### 5.  step5 - open terminal - paste 
     
   ![image](https://github.com/alimhalinew/devops/assets/38875893/45e316ae-1667-4bb8-91d4-fa9b03f167a8)
-6. Step6 - update package and dependencies 
+### 6. Step6 - update package and dependencies 
    
   ![image](https://github.com/alimhalinew/devops/assets/38875893/b7aee3a1-f085-46b9-b3bb-18162a5390c6)
 
-7. Step7 - Install Node and NPM
+### 7. Step7 - Install Node and NPM
   
   ```shell
   curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
@@ -35,19 +35,19 @@
   sudo apt install nodejs
   node --version
   ```
-8. Step8 - Create workspace folder and Clone your project from Github
+### 8. Step8 - Create workspace folder and Clone your project from Github
   > 
   ```shell
    mkdir workspace
    cd workspace
    git clone https://github.com/piyushgargdev-01/short-url-nodejs
   ```
-9. Step9 - Run your application
+### 9. Step9 - Run your application
   ```shell
    npm install
    node server.js
   ```
-10. Step10 - PM2 install
+### 10. Step10 - PM2 install
 
 >PM2 is an advanced process manager for NodeJS applications that allows you quickly start, control, or stop your node processes. It runs as a daemon on the server and will make sure your app is available 24/7/365!
   ```shell
@@ -61,7 +61,7 @@
    pm2 logs (Show log stream)
    pm2 flush (Clear logs)
   ```
-11. Step11 - nginx install and configure
+### 11. Step11 - nginx install and configure
 
 >NGINX is open-source web server software used for reverse proxy, load balancing, and caching. It provides HTTPS server capabilities and is mainly designed for maximum performance and stability. It also functions as a proxy server for email communications protocols, such as IMAP, POP3, and SMTP
  
@@ -69,7 +69,7 @@
    sudo apt install nginx
    sudo vim /etc/nginx/sites-available/default
    ```
-# if you have have multiple domain on save server, you add below configuration 
+** if you have have multiple domain on save server, you add below configuration **
 server {
     listen 80;
     server_name domain1.com www.domain1.com;
@@ -96,19 +96,22 @@ server {
     }
 }
 
-# Before restarting Nginx, check the syntax of your configuration files:
+** Before restarting Nginx, check the syntax of your configuration files:**
  ```shell
    sudo nginx -t
    ```
-# Afrer changing
+** Afrer changing **
  ```shell
    sudo systemctl restart nginx
    ```
 
 
-11. Step11 - nginx install and configure
+** 12. Step12 - SSL certificate - using nginx **
+ ```shell
+sudo apt-get install certbot python3-certbot-nginx
+sudo certbot --nginx -d your_domain.com -d www.your_domain.com
 
-
+ ```
 
 
 
