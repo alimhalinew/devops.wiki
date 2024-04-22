@@ -106,7 +106,7 @@ server {
    ```
 
 
-** 12. Step12 - SSL certificate - using nginx **
+### 12. Step12 - SSL certificate - using nginx **
  ```shell
 sudo apt-get install certbot python3-certbot-nginx
 sudo certbot --nginx -d your_domain.com -d www.your_domain.com
