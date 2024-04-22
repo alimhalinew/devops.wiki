@@ -42,11 +42,72 @@
    cd workspace
    git clone https://github.com/piyushgargdev-01/short-url-nodejs
   ```
-9. Step8 - Run your application
+9. Step9 - Run your application
   ```shell
    npm install
    node server.js
   ```
+10. Step10 - PM2 install
+
+>PM2 is an advanced process manager for NodeJS applications that allows you quickly start, control, or stop your node processes. It runs as a daemon on the server and will make sure your app is available 24/7/365!
+  ```shell
+   sudo npm i pm2 -g
+   pm2 start index
+  # Other pm2 commands
+   pm2 show app
+   pm2 status
+   pm2 restart app
+   pm2 stop app
+   pm2 logs (Show log stream)
+   pm2 flush (Clear logs)
+  ```
+11. Step11 - nginx install and configure
+
+>NGINX is open-source web server software used for reverse proxy, load balancing, and caching. It provides HTTPS server capabilities and is mainly designed for maximum performance and stability. It also functions as a proxy server for email communications protocols, such as IMAP, POP3, and SMTP
+ 
+ ```shell
+   sudo apt install nginx
+   sudo vim /etc/nginx/sites-available/default
+   ```
+# if you have have multiple domain on save server, you add below configuration 
+server {
+    listen 80;
+    server_name domain1.com www.domain1.com;
+
+    location / {
+        proxy_pass http://localhost:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+server {
+    listen 80;
+    server_name domain2.com www.domain2.com;
+
+    location / {
+        proxy_pass http://localhost:3002;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+# Before restarting Nginx, check the syntax of your configuration files:
+ ```shell
+   sudo nginx -t
+   ```
+# Afrer changing
+ ```shell
+   sudo systemctl restart nginx
+   ```
+
+
+11. Step11 - nginx install and configure
+
 
 
 
