@@ -400,3 +400,135 @@
   139  cat deployment.yml
   140  history
 ```
+# Docker Command History --
+ ```shell 
+    1  clear
+    2  sudo apt-get update
+    3  clear
+    4  sudo apt-get install docker.io
+    5  clear
+    6  sudo apt-get install docker.io
+    7  systemctl status docker
+    8  clear
+    9  docker ps
+   10  cat /etc/group
+   11  sudo usermod -aG docker $USER
+   12  cat /etc/group
+   13  sudo reboot
+   14  clear
+   15  docker ps
+   16  docker ps -a
+   17  mysql
+   18  docker run mysql:5.7
+   19  clear
+   20  docker run -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+   21  clear
+   22  docker run -d -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+   23  docker ps
+   24  ls
+   25  docker exec -it 014f6d7534a7 bash
+   26  clear
+   27  mkdir docker-projects
+   28  ls
+   29  cd docker-projects/
+   30  ls
+   31  mkdir java-app
+   32  cd java-app/
+   33  vim Hello.java
+   34  cat Hello.java
+   35  vim Hello.java
+   36  clear
+   37  ls
+   38  vim Dockerfile
+   39  ls
+   40  docker build -t java-app:latest .
+   41  vim Hello.java
+   42  docker build -t java-app:latest .
+   43  docker images
+   44  clear
+   45  docker run java-app:latest
+   46  history
+   47  clear
+   48  docker ps
+   49  clear
+   50  ls
+   51  cd ..
+   52  mkdir flask-app
+   53  ls
+   54  cd flask-app/
+   55  ls
+   56  vim app.py
+   57  vim app.py
+   58  ls
+   59  rm app.py
+   60  git clone https://github.com/LondheShubham153/flask-app-ecs.git
+   61  cd flask-app-ecs/
+   62  clear
+   63  ls
+   64  rm Dockerfile
+   65  ls
+   66  vim Dockerfile
+   67  ls
+   68  vim Dockerfile
+   69  cat Dockerfile
+   70  clear
+   71  docker build . -t flask-app:latest
+   72  clear
+   73  docker images
+   74  clear
+   75  docker run -p 80:80 flask-app:latest
+   76  vim requirements.txt
+   77  clear
+   78  docker build . -t flask-app:latest
+   79  clear
+   80  docker run -p 80:80 flask-app:latest
+   81  clear
+   82  cat Dockerfile
+   83  cat ../../java-app/Dockerfile
+   84  clear
+   85  docker run -d -p 80:80 flask-app:latest
+   86  clear
+   87  ls
+   88  docker ps
+   89  docker exec -it 51a3d7567303 bash
+   90  clear
+   91  ls
+   92  cd ..
+   93  ls
+   94  mkdir node-app
+   95  cd node-app/
+   96  git clone https://github.com/LondheShubham153/node-todo-cicd.git
+   97  clear
+   98  ls
+   99  cd node-todo-cicd/
+  100  ls
+  101  rm Dockerfile
+  102  cat README.md
+  103  clear
+  104  vim Dockerfile
+  105  ls
+  106  cat app.js
+  107  clear
+  108  ls
+  109  cat package.json
+  110  clear
+  111  vim Dockerfile
+  112  ls
+  113  vim Dockerfile
+  114  docker build -t node-app:latest .
+  115*
+  116  vim Dockerfile
+  117  docker build -t node-app:latest .
+  118  docker ps
+  119  clear
+  120  docker run -d node-app:latest
+  121  docker ps
+  122  docker kill d0d8277b7a28
+  123  docker run -d -p 8000:8000 node-app:latest
+  124  clear
+  125  docker container prune
+  126  history
+
+ ```
+   
+
