@@ -530,5 +530,392 @@
   126  history
 
  ```
+
+# Docker Advance Command History --
+ ```shell  
+    1  clear
+    2  sudo apt-get update
+    3  clear
+    4  sudo apt-get install docker.io
+    5  clear
+    6  sudo apt-get install docker.io
+    7  systemctl status docker
+    8  clear
+    9  docker ps
+   10  cat /etc/group
+   11  sudo usermod -aG docker $USER
+   12  cat /etc/group
+   13  sudo reboot
+   14  docker ps
+   15  docker stop  483aeeb55511
+   16  clear
+   17  docker ps
+   18  docker ps -a
+   19  mysql
+   20  docker run mysql:5.7
+   21  clear
+   22  docker run -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+   23  clear
+   24  docker run -d -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+   25  docker ps
+   26  ls
+   27  docker exec -it 014f6d7534a7 bash
+   28  clear
+   29  mkdir docker-projects
+   30  ls
+   31  cd docker-projects/
+   32  ls
+   33  mkdir java-app
+   34  cd java-app/
+   35  vim Hello.java
+   36  cat Hello.java
+   37  vim Hello.java
+   38  clear
+   39  ls
+   40  vim Dockerfile
+   41  ls
+   42  docker build -t java-app:latest .
+   43  vim Hello.java
+   44  docker build -t java-app:latest .
+   45  docker images
+   46  clear
+   47  docker run java-app:latest
+   48  history
+   49  clear
+   50  docker ps
+   51  clear
+   52  ls
+   53  cd ..
+   54  mkdir flask-app
+   55  ls
+   56  cd flask-app/
+   57  ls
+   58  vim app.py
+   59  vim app.py
+   60  ls
+   61  rm app.py
+   62  git clone https://github.com/LondheShubham153/flask-app-ecs.git
+   63  cd flask-app-ecs/
+   64  clear
+   65  ls
+   66  rm Dockerfile
+   67  ls
+   68  vim Dockerfile
+   69  ls
+   70  vim Dockerfile
+   71  cat Dockerfile
+   72  clear
+   73  docker build . -t flask-app:latest
+   74  clear
+   75  docker images
+   76  clear
+   77  docker run -p 80:80 flask-app:latest
+   78  vim requirements.txt
+   79  clear
+   80  docker build . -t flask-app:latest
+   81  clear
+   82  docker run -p 80:80 flask-app:latest
+   83  clear
+   84  cat Dockerfile
+   85  cat ../../java-app/Dockerfile
+   86  clear
+   87  docker run -d -p 80:80 flask-app:latest
+   88  clear
+   89  ls
+   90  docker ps
+   91  docker exec -it 51a3d7567303 bash
+   92  clear
+   93  ls
+   94  cd ..
+   95  ls
+   96  mkdir node-app
+   97  cd node-app/
+   98  git clone https://github.com/LondheShubham153/node-todo-cicd.git
+   99  clear
+  100  ls
+  101  cd node-todo-cicd/
+  102  ls
+  103  rm Dockerfile
+  104  cat README.md
+  105  clear
+  106  vim Dockerfile
+  107  ls
+  108  cat app.js
+  109  clear
+  110  ls
+  111  cat package.json
+  112  clear
+  113  vim Dockerfile
+  114  ls
+  115  vim Dockerfile
+  116  docker build -t node-app:latest .
+  117  vim Dockerfile
+  118  docker build -t node-app:latest .
+  119  docker ps
+  120  clear
+  121  docker run -d node-app:latest
+  122  docker ps
+  123  docker kill d0d8277b7a28
+  124  docker run -d -p 8000:8000 node-app:latest
+  125  clear
+  126  docker container prune
+  127  history
+  128  docker ps
+  129  dockerdocker scout quickview nginx:latest
+  130  docker scout quickview nginx:latest
+  131  docker scout cves nginx:latest
+  132  cd ~/.docker/cli-plugins
+  133  ls
+  134  cd ..
+  135  rm cli-plugins/
+  136  rm -r cli-plugins/
+  137  cd
+  138  docker scout cves nginx:latest
+  139  docker login
+  140  docker logout
+  141  clear
+  142  docker login
+  143  docker images
+  144  ls
+  145  cd docker-projects/
+  146  ls
+  147  clear
+  148  ls
+  149  cd flask-app/
+  150  ls
+  151  cd flask-app-ecs/
+  152  docker build . -t batch-6-pyton:latest
+  153  docker images
+  154  clear
+  155  docker tag batch-6-pyton:latest trainwithshubham/batch-6-python:latest
+  156  docker images
+  157  docker push trainwithshubham/batch-6-python
+  158  docker images
+  159  docker rmi 5476e524833a e301b6ca4781
+  160  docker rmi 5476e524833a e301b6ca4781 --force
+  161  clear
+  162  docker images
+  163  docker pull trainwithshubham/batch-6-python:latest
+  164  cd
+  165  clear
+  166  docker run -d -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+  167  docker ps
+  168  docker kill 6f3627bf041d
+  169  docker run -d --name mysql -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+  170  docker ps
+  171  clear
+  172  docker ps
+  173  docker exec -it ecc3696c3da3 bash
+  174  docker ps
+  175  docker restart ecc3696c3da3
+  176  docker exec -it ecc3696c3da3 bash
+  177  docker ps
+  178  docker kill ecc3696c3da3
+  179  clear
+  180  docker run -d -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+  181  docker ps
+  182  docker exec -it b51b77e39012 bash
+  183  mkdir volumes
+  184  ls
+  185  cd volumes/
+  186  mkdir mysql-data
+  187  cd mysql-data/
+  188  pwd
+  189  clear
+  190  docker ps
+  191  docker kill b51b77e39012
+  192  clear
+  193  pwd
+  194  docker run -d -v $(pwd):/var/lib/mysql --name mysql-safe -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+  195  docker ps
+  196  ls
+  197  docker ps
+  198  docker exec -it 80e8a9680d70 bash
+  199  docker ps
+  200  docker kill 80e8a9680d70
+  201  docker ps
+  202  ls
+  203  docker run -d -v $(pwd):/var/lib/mysql --name mysql-safe -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+  204  docker rm mysql-name
+  205  docker rm  mysql-safe
+  206  docker run -d -v $(pwd):/var/lib/mysql --name mysql-safe -e MYSQL_ROOT_PASSWORD=test@123 mysql:5.7
+  207  clear
+  208  docker [s
+  209  docker ps
+  210  docker exec -it 388dd591807a bash
+  211  cd ..
+  212  clear
+  213  cd ..
+  214  ls
+  215  cd docker-projects/
+  216  git clone https://github.com/LondheShubham153/two-tier-flask-app.git
+  217  ls
+  218  cd two-tier-flask-app/
+  219  clear
+  220  ls
+  221  cat Dockerfile
+  222  clear
+  223  vim Dockerfile
+  224  ls
+  225  vim app.py
+  226  clear
+  227  vim app.py
+  228  docker run -d -p 5000:5000 -e MYSQL_HOST=mysql -e MYSQL_USER=root -e MYSQL_PASSWORD=test@123 -e MYSQL_DB=KYC
+  229  clear
+  230  docker build -t two-tier-backend:latest .
+  231  clear
+  232  docker run -d -p 5000:5000 -e MYSQL_HOST=mysql -e MYSQL_USER=root -e MYSQL_PASSWORD=test@123 -e MYSQL_DB=KYC two-tier-backend:latest
+  233  docker [s
+  234  docker ps
+  235  docker inspect 72b068ce751f
+  236  clear
+  237  docker ps
+  238  docker inspect 388dd591807a
+  239  clear
+  240  docker network ls
+  241  docker network rm c663b91c2b37
+  242  clear
+  243  docker network create twotier
+  244  docker network ls
+  245  clear
+  246  docker ps
+  247  docker kill 72b068ce751f
+  248  docker run -d -p 5000:5000 -e MYSQL_HOST=mysql-safe -e MYSQL_USER=root -e MYSQL_PASSWORD=test@123 -e MYSQL_DB=KYC two-tier-backend:latest
+  249  docker ps
+  250  docker kill db10a1794458 388dd591807a
+  251  clear
+  252  cd
+  253  cd volumes/
+  254  cd mysql-data/
+  255  pwd
+  256  docker run -d -v $(pwd):/var/lib/mysql --network twotier -e MYSQL_USER=root -e MYSQL_PASSWORD=test@123 -e MYSQL_DB=KYC --name two-tier-mysql mysql:5.7
+  257  docker ps
+  258  docker inspect 26aab74d5660
+  259  c;ear
+  260  clear
+  261  docker run -d -p 5000:5000 -e MYSQL_HOST=two-tier-mysql -e MYSQL_USER=root -e MYSQL_PASSWORD=test@123 -e MYSQL_DB=KYC --network twotier two-tier-backend:latest
+  262  docker ps
+  263  docker inspect e80b9d9fc988
+  264  clear
+  265  docker network ls
+  266  docker inspect 44cfd8718a06
+  267  clear
+  268  cd ..
+  269  ls
+  270  cd ..
+  271  clear
+  272  ls
+  273  cd docker-projects/
+  274  ls
+  275  cd flask-app/
+  276  ls
+  277  cd flask-app-ecs/
+  278  docker images
+  279  clear
+  280  ls
+  281  cat Dockerfile
+  282  clear
+  283  docker build -t flaskapp:latest .
+  284  docker images
+  285  clear
+  286  vim Dockerfile
+  287  docker images
+  288  clear
+  289  vim Dockerfile
+  290  docker build -t multi-tier-flask:latest .
+  291  clear
+  292  docker images
+  293  clear
+  294  docker run multi-tier-flask:latest
+  295  clear
+  296  cd ..
+  297  ls
+  298  cd two-tier-flask-app/
+  299  ls
+  300  rm docker-compose.yml
+  301  clear
+  302  vim docker-compose.yml
+  303  docker ps
+  304  docker kill e80b9d9fc988 26aab74d5660
+  305  docker rm two-tier-mysql
+  306  docker images
+  307  docker system prune
+  308  clear
+  309  ls
+  310  docker-compose up
+  311  sudo apt  install docker-compose
+  312  clear
+  313  docker-compose up
+  314  clear
+  315  vim docker-compose.yml
+  316  docker ps
+  317  docker-compose up
+  318  clear
+  319  vim docker-compose.yml
+  320  docker-compose up -d
+  321  docker network ls
+  322  docker inspect 97e3296215af
+  323  clersa
+  324  clear
+  325  vim docker-compose.yml
+  326  cat docker-compose.yml
+  327  vim docker-compose.yml
+  328  clear
+  329  docker ps -a
+  330  docker-compose down
+  331  clear
+  332  docker-compose up -d
+  333  docker network ls
+  334  docker inspect abde326500ad
+  335  clear
+  336  docker ps
+  337  docker ps -a
+  338  docker logs d477d4f37c1a
+  339  vim docker-compose.yml
+  340  docker-compose down
+  341  clear
+  342  docker-compose up
+  343  clear
+  344  ls
+  345  cat message.sql
+  346  vim docker-compose.yml
+  347  docker ps
+  348  docker-compose up -d
+  349  docker ps
+  350  clear
+  351  vim docker-compose.yml
+  352  docker ps
+  353  docker logs 40fabb0873ea
+  354  clear
+  355  vim docker-compose.yml
+  356  docker-compose down
+  357  docker-compose up
+  358  clear
+  359  docker ps
+  360  docker-compose up -d
+  361  docker ps
+  362  docker exec -it a7f2558e042b bash
+  363  vim docker-compose.yml
+  364  docker compose down
+  365  docker-compose down
+  366  clear
+  367  ls
+  368  docker-compose up -d
+  369  docker ps
+  370  docker kill 64ebfa00ef3e 6266e70f27dc
+  371  docker-compose up -d
+  372  clear
+  373  cd
+  374  clear
+  375  docker scout
+  376  mkdir ~/.docker/cli-plugins
+  377  cd ~/.docker/cli-plugins
+  378  ls
+  379  cd
+  380  curl -sSfL https://raw.githubusercontent.com/docker/scout-cli/main/install.sh | sh -s --
+  381  docker scout
+  382  history
+
+  ```
    
 
