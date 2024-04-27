@@ -44,7 +44,33 @@ curl localhost:8080
   -- After login
   ![image](https://github.com/alimhalinew/devops/assets/38875893/e8c74b05-2bbc-40e6-b337-ef4b8d550ffe)
 
-  
+  ### Step7
+  -- Selected suggested plugins
+   ![image](https://github.com/alimhalinew/devops/assets/38875893/655ef335-2919-4501-a65f-b37eef7c05fa)
+
+  ### Step8
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/588ac855-804d-43e2-8a1a-203a9de6a9ff)
+ 
+  ### Step9
+   ![image](https://github.com/alimhalinew/devops/assets/38875893/ff6a55b2-1b23-49c4-a522-65c6087db241)
+ 
+  ### Step10
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/e650b3c5-4d7b-45de-bbc6-31b39f503e4c)
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+   
 
 
 
