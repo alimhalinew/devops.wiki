@@ -253,9 +253,9 @@
   251  awk '$2>=08:53:22 && $2<=08:53:53' application.log
   252  awk '$2>"08:53:22" && $2<"08:53:53"' application.log
   253  history
-```
-
-# Kubernetes Command History --
+  ```
+# Kubernetes Command History
+  
     ```shell  
     1 clear
     2  curl -LO https://lnkd.in/dQvp5rz3 -s https://lnkd.in/d9kd7ByQ
