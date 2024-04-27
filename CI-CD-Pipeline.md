@@ -23,6 +23,30 @@ echo "deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc]" \
 sudo apt-get update
 sudo apt-get install jenkins
 ```
+### Step3  - 
+```shell
+curl localhost:8080
+```
+
+### Step4
+ - Go to Security ->inbound roule->add new -> put 8080 port and choose ipv4 anywhere
+ - Open public IP with port number 8080 in browser  
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/0b478ceb-a658-4e5a-bced-47759bd557a1)
+
+### Step5
+  - Get admin password
+  ```shell
+    sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+  ```
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/f7cd6674-787c-4072-b31a-8572c7c9fce8)
+
+ ### Step6
+  -- After login
+  ![image](https://github.com/alimhalinew/devops/assets/38875893/e8c74b05-2bbc-40e6-b337-ef4b8d550ffe)
+
+  
+
+
 
 
 
