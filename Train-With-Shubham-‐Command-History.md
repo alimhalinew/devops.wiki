@@ -397,4 +397,5 @@
   138  kubectl delete pod node-app-deployment-86797f5d88-mvpzd -n node-app
   139  cat deployment.yml
   140  history
- ```
+
+   ```
