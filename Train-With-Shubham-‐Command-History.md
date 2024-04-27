@@ -256,7 +256,7 @@
   ```
 # Kubernetes Command History
   
-    ```shell  
+ ```shell  
     1 clear
     2  curl -LO https://lnkd.in/dQvp5rz3 -s https://lnkd.in/d9kd7ByQ
     3  clear
@@ -266,6 +266,8 @@
     7  sudo systemctl enable --now docker
     8  clear
     9  docker ps
+```
+ ```shell  
    10  sudo chown $USER /var/run/docker.sock
    11  docker ps
    12  curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
@@ -397,5 +399,4 @@
   138  kubectl delete pod node-app-deployment-86797f5d88-mvpzd -n node-app
   139  cat deployment.yml
   140  history
-
-   ```
+```
