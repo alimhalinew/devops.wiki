@@ -62,7 +62,15 @@ curl localhost:8080
 
    ![image](https://github.com/alimhalinew/devops/assets/38875893/6fb4afe7-d0bd-4fd6-9f3c-6ab4455bb1f7)
 
+
  ### Step12
+   --- install docker and docker compose
+
+![image](https://github.com/alimhalinew/devops/assets/38875893/f9b1125f-bc2f-4945-9fcf-18eceee66cc4)
+
+
+
+ ### Step13
   - to check group permission
    
  ```shell
@@ -70,12 +78,14 @@ curl localhost:8080
    ```
 ![image](https://github.com/alimhalinew/devops/assets/38875893/f4da5e91-35c0-44fb-9740-2152c6bc0c6b)
 
- ### Step13
+ ### Step14
 add current user to docker group
 
 ```
 sudo usermod -aG docker $USER    
 sudo usermod -aG docker jenkins
+sudo systemctl restart docker
+sudo systemctl restart jenkins
 sudo reboot
 ```
 
