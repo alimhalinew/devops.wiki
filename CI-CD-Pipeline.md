@@ -64,17 +64,20 @@ curl localhost:8080
 
  ### Step12
   - to check group permission
-    ```shell
+   
+ ```shell
     cat /etc/group
    ```
 ![image](https://github.com/alimhalinew/devops/assets/38875893/f4da5e91-35c0-44fb-9740-2152c6bc0c6b)
 
  ### Step13
-````
-sudo usermod -aG docker $USER    // add current user to docker group
+add current user to docker group
+
+```
+sudo usermod -aG docker $USER    
 sudo usermod -aG docker jenkins
 sudo reboot
-````
+```
 
 
 
