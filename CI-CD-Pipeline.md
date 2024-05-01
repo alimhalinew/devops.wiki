@@ -57,6 +57,27 @@ curl localhost:8080
   ### Step10
   ![image](https://github.com/alimhalinew/devops/assets/38875893/e650b3c5-4d7b-45de-bbc6-31b39f503e4c)
 
+ ### Step11
+  - permission denied error on console when creating docker image
+
+   ![image](https://github.com/alimhalinew/devops/assets/38875893/6fb4afe7-d0bd-4fd6-9f3c-6ab4455bb1f7)
+
+ ### Step12
+  - to check group permission
+    ```shell
+    cat /etc/group
+   ```
+![image](https://github.com/alimhalinew/devops/assets/38875893/f4da5e91-35c0-44fb-9740-2152c6bc0c6b)
+
+ ### Step13
+````
+sudo usermod -aG docker $USER    // add current user to docker group
+sudo usermod -aG docker jenkins
+sudo reboot
+````
+
+
+
 
 
 
