@@ -27,6 +27,19 @@ sudo apt-get install jenkins
 ```shell
 curl localhost:8080
 ```
+### Step3-1  - Change Jenkins password
+ --- https://www.jenkins.io/doc/book/system-administration/admin-password-reset-instructions/
+
+```
+ sudo systemctl stop jenkins
+ cd /var/lib/jenkins/
+ sudo vim config.xml
+  -- update true to false under usesecurity xml node
+ sudo systemctl start jenkins  
+
+```
+
+
 
 ### Step4
  - Go to Security ->inbound roule->add new -> put 8080 port and choose ipv4 anywhere
