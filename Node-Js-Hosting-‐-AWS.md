@@ -13,6 +13,11 @@
 
 
 ### 3. Step3- Click Elastic Ip link -create elastic ip (static Ip) and bind with your instance, because static does not change If the instance started.  
+![image](https://github.com/alimhalinew/devops/assets/38875893/d3c03914-8d69-4675-908f-fe83962423f3)
+![image](https://github.com/alimhalinew/devops/assets/38875893/23bba89c-0e57-4123-bf26-e312e86ab94d)
+![image](https://github.com/alimhalinew/devops/assets/38875893/c6a0c556-665f-4e0e-8950-0eb621ae4dbb)
+
+
   
 ### 4. Step4 - connect instance 
     
