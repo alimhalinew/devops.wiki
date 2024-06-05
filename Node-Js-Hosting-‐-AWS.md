@@ -116,6 +116,20 @@ sudo certbot --nginx -d your_domain.com -d www.your_domain.com
 
  ```
 
+#---------------------React App----------------------------
+
+#Step 1
+   
+![image](https://github.com/alimhalinew/devops/assets/38875893/b11be264-a07a-4798-a990-628f78fb056c)
+![image](https://github.com/alimhalinew/devops/assets/38875893/cbd3db78-d31b-4cde-a3ff-a00cd4b22c98)
+![image](https://github.com/alimhalinew/devops/assets/38875893/95c7a681-91d4-412e-be86-ccc3d469e61f)
+![image](https://github.com/alimhalinew/devops/assets/38875893/980d3184-c90e-4547-b203-87ea8fc546de)
+
+Step2
+![image](https://github.com/alimhalinew/devops/assets/38875893/75bca461-6a3a-4815-91bb-5de2aa0b50b6)
+
+
+
 
 
 
